@@ -1,0 +1,289 @@
+{
+  "schema": "bound_storage_inflated_v1",
+  "created_utc": "2026-12-05T10:16:12.554891+00:00",
+  "stage": "27 historically viewed pairs; analytic3case pilot viewed; compressed-uniform controls not yet evaluated. All banks kernel-selected.",
+  "primary": "Per-frame inflated positive histories; Q11 at32KiB/Q14 at48KiB. Also give strong uniform controls the identical positive-history compression and refit within the same memory cap.",
+  "arms": [
+    {
+      "id": "b32_inflated",
+      "kind": "inflated",
+      "bank": "fit_k34_canonical_minimax",
+      "K": 31,
+      "Q": 11,
+      "G": 64,
+      "budget": 32768,
+      "bytes": 32184,
+      "eligible": true
+    },
+    {
+      "id": "b32_samebank_full64",
+      "kind": "full_fine",
+      "bank": "fit_k34_canonical_minimax",
+      "K": 31,
+      "Q": 11,
+      "G": 64,
+      "budget": 32768,
+      "bytes": 42912,
+      "eligible": false
+    },
+    {
+      "id": "b32_uniform_g32",
+      "kind": "uniform",
+      "bank": "fit_k35_canonical_minimax",
+      "K": 33,
+      "Q": 0,
+      "G": 32,
+      "budget": 32768,
+      "bytes": 32272,
+      "eligible": true
+    },
+    {
+      "id": "b48_inflated",
+      "kind": "inflated",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 47896,
+      "eligible": true
+    },
+    {
+      "id": "b48_samebank_full64",
+      "kind": "full_fine",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 64256,
+      "eligible": false
+    },
+    {
+      "id": "b48_uniform_g40",
+      "kind": "uniform",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 0,
+      "G": 40,
+      "budget": 49152,
+      "bytes": 48928,
+      "eligible": true
+    },
+    {
+      "id": "b48_inflated_q16",
+      "kind": "inflated",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 16,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 48440,
+      "eligible": true
+    },
+    {
+      "id": "b32_inflated_uniform_g32",
+      "kind": "inflated_uniform",
+      "bank": "fit_k49_canonical_nnls",
+      "K": 40,
+      "Q": 0,
+      "G": 32,
+      "budget": 32768,
+      "bytes": 32656,
+      "eligible": true
+    },
+    {
+      "id": "b32_inflated_uniform_g64",
+      "kind": "inflated_uniform",
+      "bank": "fit_k34_canonical_minimax",
+      "K": 31,
+      "Q": 0,
+      "G": 64,
+      "budget": 32768,
+      "bytes": 31232,
+      "eligible": true
+    },
+    {
+      "id": "b48_inflated_uniform_g64",
+      "kind": "inflated_uniform",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 0,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 46128,
+      "eligible": true
+    }
+  ],
+  "cases": [
+    {
+      "dataset": "ltafdb",
+      "record": "01",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "112",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "13",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 323,
+      "stratum": "historical_stress"
+    }
+  ],
+  "timing_seed": 20261207,
+  "timing_repeats": 3,
+  "target": "Improve final alarm certification at a fixed persistent numerical memory cap; report latency tradeoffs rather than claim universal resource dominance.",
+  "rounding": "nearest32 positive histories plus per-frame analytic query inflation; three f64 constants in fullfine, two in uniform; signed states stayfloat64",
+  "criteria": "Full reference containment, zero false certifications, same-bank candidate identity; compare strong uniform/refit and full64 same-bank precision control.",
+  "memory": "state+bank parameters+96B readout queue; shared model/input/batched diagnostic outputs excluded equally",
+  "scope": "Positive-state rounding only is protected. Existing float64 dot/guard/readout still use heuristic cushion; whole algorithm is not directed-rounding verified."
+}

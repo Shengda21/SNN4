@@ -1,0 +1,253 @@
+{
+  "schema": "recent_extension_v1",
+  "created_utc": "2026-12-06T03:41:35.207161+00:00",
+  "bank_path": "protocol/recent_extension_banks.json",
+  "cases": [
+    {
+      "dataset": "ltafdb",
+      "record": "01",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "112",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "13",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 323,
+      "stratum": "historical_stress"
+    }
+  ],
+  "arms": [
+    {
+      "id": "b48_inflated",
+      "kind": "inflated",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 47896,
+      "eligible": true
+    },
+    {
+      "id": "b48_samebank_full64",
+      "kind": "full_fine",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 64256,
+      "eligible": false
+    },
+    {
+      "id": "b48_uniform_g40",
+      "kind": "uniform",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 0,
+      "G": 40,
+      "budget": 49152,
+      "bytes": 48928,
+      "eligible": true
+    },
+    {
+      "id": "b48_inflated_uniform_g64",
+      "kind": "inflated_uniform",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 0,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 46128,
+      "eligible": true
+    },
+    {
+      "id": "b48_strict_updating",
+      "kind": "mixed",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 47872,
+      "eligible": true
+    },
+    {
+      "id": "logquad_b48_inflated",
+      "kind": "inflated",
+      "bank": "logquad_50",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 47896,
+      "eligible": true
+    },
+    {
+      "id": "logquad_b48_inflated_uniform_g64",
+      "kind": "inflated_uniform",
+      "bank": "logquad_50",
+      "K": 50,
+      "Q": 0,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 46128,
+      "eligible": true
+    }
+  ],
+  "timing_repeats": 3,
+  "timing_seed": 20261205,
+  "rounding": "Nearest32 per-frame analytic inflation or strict upward positive recurrence; frozen candidate64; full pipeline numerical tolerance.",
+  "selection": "All original27diagnostic pairs, each newmethod included without output-dependent selection; log-Laplace bank constructor selected only by kernel error.",
+  "new_method": "Log-Laplace quadrature applied to exact discrete L1 kernel; adaptation, not complete reproduction of a PDE solver."
+}

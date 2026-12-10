@@ -1,0 +1,3157 @@
+{
+  "schema": "bound_storage_confirmation_reservation_v1",
+  "created_utc": "2026-12-05T10:16:12.561411+00:00",
+  "cases": [
+    {
+      "dataset": "ltafdb",
+      "record": "00",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "00",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "00",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "01",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "01",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "03",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "03",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "03",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "05",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "05",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "05",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "10",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "10",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "10",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "100",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "100",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "100",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "101",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "101",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "101",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "102",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "102",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "102",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "103",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "103",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "103",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "104",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "104",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "104",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "105",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "105",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "105",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "11",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "11",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "11",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "110",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "110",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "110",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "111",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "111",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "111",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "112",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "112",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "113",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "113",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "113",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "114",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "114",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "114",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "115",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "115",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "115",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "116",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "116",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "116",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "117",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "117",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "117",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "118",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "118",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "118",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "119",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "119",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "119",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "12",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "12",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "12",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "120",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "120",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "120",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "121",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "121",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "121",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "122",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "122",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "122",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "13",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "13",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "15",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "15",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "15",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "16",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "16",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "16",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "17",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "17",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "17",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "18",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "18",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "18",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "19",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "19",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "19",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "200",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "200",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "200",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "201",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "201",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "201",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "202",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "202",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "202",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "203",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "203",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "203",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "204",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "204",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "204",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "205",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "205",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "205",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "206",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "206",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "206",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "207",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "207",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "207",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "208",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "208",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "208",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "21",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "21",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "21",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "22",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "22",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "22",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "23",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "23",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "23",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "24",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "24",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "24",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "25",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "25",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "25",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "26",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "26",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "26",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "28",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "28",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "28",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "30",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "30",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "30",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "32",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "32",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "32",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "33",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "33",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "33",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "34",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "34",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "34",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "35",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "35",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "35",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "37",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "37",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "37",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "38",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "38",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "38",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "39",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "39",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "39",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "42",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "42",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "42",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "43",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "43",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "43",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "44",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "44",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "44",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "45",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "45",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "45",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "47",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "47",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "47",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "48",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "48",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "48",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "51",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "51",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "51",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "53",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "53",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "53",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "54",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "54",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "54",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "55",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "55",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "55",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "56",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "56",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "56",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "58",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "58",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "58",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "60",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "60",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "60",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "62",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "62",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "62",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "64",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "64",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "64",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "65",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "65",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "65",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "68",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "68",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "68",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "69",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "69",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "69",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "70",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "70",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "70",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "71",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "71",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "71",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "72",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "72",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "72",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "74",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "74",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "74",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "004",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "004",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "004",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "005",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "005",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "005",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "006",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "006",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "006",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "007",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "007",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "007",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "008",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "008",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "008",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "009",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "009",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "009",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "010",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "010",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "010",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "011",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "011",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "011",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "012",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "012",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "012",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "013",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "013",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "013",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "014",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "014",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "014",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "017",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "017",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "017",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "018",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "018",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "018",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "019",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "019",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "019",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "020",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "020",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "020",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "021",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "021",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "021",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "022",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "022",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "022",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "023",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "023",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "023",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "024",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "024",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "024",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "025",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "025",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "025",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "026",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "026",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "026",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "027",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "027",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "027",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "028",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "028",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "028",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "029",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "029",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "029",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "031",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "031",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "031",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "032",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "032",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "032",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "033",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "033",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "033",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "034",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "034",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "034",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "035",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "035",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "035",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "036",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "036",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "036",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "037",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "037",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "037",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "038",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "038",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "038",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "039",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "039",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "039",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "040",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "040",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "040",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "041",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "041",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "041",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "042",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "042",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "042",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "043",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "043",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "043",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "045",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "045",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "045",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "046",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "046",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "046",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "047",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "047",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "047",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "048",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "048",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "048",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "049",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "049",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "049",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "050",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "050",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "050",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "051",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "051",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "051",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "054",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "054",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "054",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "055",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "055",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "055",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "056",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "056",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "056",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "062",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "062",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "062",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "064",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "064",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "064",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "065",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "065",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "065",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "070",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "070",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "070",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "071",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "071",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "071",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "073",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "073",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "073",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "077",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "077",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "077",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "084",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "084",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "084",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "086",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "086",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "086",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "102",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "102",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "102",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "103",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "103",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "103",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "105",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "105",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "105",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "106",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "106",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "106",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "107",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "107",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "107",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "108",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "108",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "108",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "109",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "109",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "109",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "110",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "110",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "110",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "111",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "111",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "111",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "112",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "112",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "112",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "113",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "113",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "113",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "114",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "114",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "114",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "115",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "115",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "115",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "116",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "116",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "116",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "118",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "118",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "118",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "122",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "122",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "122",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "124",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "124",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "124",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "125",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "125",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "125",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "126",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "126",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "126",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "127",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "127",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "127",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "128",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "128",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "128",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "129",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "129",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "129",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "130",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "130",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "130",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "131",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "131",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "131",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "132",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "132",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "132",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "133",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "133",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "133",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "134",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "134",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "134",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "135",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "135",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "135",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "136",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "136",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "136",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "137",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "137",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "137",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "138",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "138",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "138",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "139",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "139",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "139",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "140",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "140",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "140",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "141",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "141",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "141",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "142",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "142",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "142",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "143",
+      "seed": 321,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "143",
+      "seed": 322,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "143",
+      "seed": 323,
+      "stratum": "new_provider_confirmation_pre_frozen"
+    }
+  ],
+  "arms": [
+    {
+      "id": "b48_inflated",
+      "kind": "inflated",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 47896,
+      "eligible": true
+    },
+    {
+      "id": "b48_samebank_full64",
+      "kind": "full_fine",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 14,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 64256,
+      "eligible": false
+    },
+    {
+      "id": "b48_inflated_uniform_g64",
+      "kind": "inflated_uniform",
+      "bank": "legacy_positive_refit",
+      "K": 50,
+      "Q": 0,
+      "G": 64,
+      "budget": 49152,
+      "bytes": 46128,
+      "eligible": true
+    }
+  ],
+  "launch_condition": "27case full study audit passes and48KiB inflated fullfine improves coverage over compressed uniform; then evaluate every reserved pair without tuning banks/Q/grouping.",
+  "scope": "These recordings have appeared in historical model studies; held out only from new storage-provider experimentation. No unseen-patient claim."
+}

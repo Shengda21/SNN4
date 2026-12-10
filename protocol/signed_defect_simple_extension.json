@@ -1,0 +1,469 @@
+{
+  "schema": "signed_defect_simple_extension_v1",
+  "created_utc": "2026-12-03T08:37:47.749343+00:00",
+  "status": "frozen_after_stage1_development_before_stage2_results",
+  "parent_protocol": "protocol/signed_defect_plan.json",
+  "parent_protocol_modified": false,
+  "reason": "Replace the costly temporal-center primary by the already-run forcing_only development variant; preserve all stage2 cases and utility thresholds. This is explicit development selection, not a retroactive preregistered primary success.",
+  "development_source": "results/signed_defect_v1_mechanism/summary.json",
+  "development_pairs": [
+    {
+      "dataset": "ltafdb",
+      "record": "01",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "112",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "13",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    }
+  ],
+  "stage1_decision": {
+    "original_primary": "signed_defect",
+    "numerical_safety_summary": "passed all33 arm-case rows; independent saved-array and proof audit pending",
+    "original_stage1_mechanism_pass": true,
+    "original_stage1_competition_pass": false,
+    "original_stage1_overall_pass": false,
+    "competition_stop": "The added positive-constrained refit uniform baseline has coverage within0.1pp of main in each viewed case, lower bytes58912<60560, and warm runtime<=1.05x main in all three. It satisfies the original competition-screen intention and numerical stop criterion; the raw signed b+c conditional baseline itself is unavailable.",
+    "original_conditional_arm_scope": "Original unconstrained signed b+c has9 nonpositive coefficients, so raw direct positive refit is not applicable. Actual positive_refit_* arms use a separately positivity-constrained kernel-only fit; disclose this additional development control rather than equating it to raw b+c.",
+    "forcing_selection": "forcing_only reaches100% on112/13, as does main; on01 it retains98.91072249% versus main98.99181015%,30 fewer scored certifications. It uses52880 vs60560 bytes and is6.64-7.28% faster on these three warm medians. Therefore cross-time center is not necessary for the large observed gains.",
+    "forcing_stage1_mechanism_pass": true,
+    "forcing_stage1_utility_status": "Promising selected-record memory/coverage tradeoff, not global winner: positive_refit_fullfine gives100% on all3 and is9.7-15.0% faster than forcing_only, at64256bytes. Record01 remains a known failure. No stage2 success assumed.",
+    "per_case": [
+      {
+        "record": "01",
+        "scored_frames": 36997,
+        "main_coverage": 0.9899181014676866,
+        "forcing_coverage": 0.9891072249101278,
+        "old_coverage": 0.9891072249101278,
+        "center_off_coverage": 0.9891072249101278,
+        "positive_uniform_coverage": 0.9891072249101278,
+        "positive_fullfine_coverage": 1.0,
+        "main_gain_vs_old_pp": 0.08108765575587373,
+        "main_gain_vs_center_off_pp": 0.08108765575587373,
+        "forcing_gain_vs_old_pp": 0.0,
+        "positive_uniform_minus_main_pp": -0.08108765575587373,
+        "positive_uniform_time_over_main": 0.9312997064521144,
+        "forcing_time_over_main": 0.9271981408486678,
+        "forcing_time_over_positive_fullfine": 1.1078825538768458
+      },
+      {
+        "record": "112",
+        "scored_frames": 43171,
+        "main_coverage": 1.0,
+        "forcing_coverage": 1.0,
+        "old_coverage": 0.31595283871117186,
+        "center_off_coverage": 0.31595283871117186,
+        "positive_uniform_coverage": 1.0,
+        "positive_fullfine_coverage": 1.0,
+        "main_gain_vs_old_pp": 68.40471612888281,
+        "main_gain_vs_center_off_pp": 68.40471612888281,
+        "forcing_gain_vs_old_pp": 68.40471612888281,
+        "positive_uniform_minus_main_pp": 0.0,
+        "positive_uniform_time_over_main": 0.9523217531263917,
+        "forcing_time_over_main": 0.933621822076347,
+        "forcing_time_over_positive_fullfine": 1.1751542537639874
+      },
+      {
+        "record": "13",
+        "scored_frames": 35866,
+        "main_coverage": 1.0,
+        "forcing_coverage": 1.0,
+        "old_coverage": 0.9520158367255896,
+        "center_off_coverage": 0.9520158367255896,
+        "positive_uniform_coverage": 1.0,
+        "positive_fullfine_coverage": 1.0,
+        "main_gain_vs_old_pp": 4.798416327441036,
+        "main_gain_vs_center_off_pp": 4.798416327441036,
+        "forcing_gain_vs_old_pp": 4.798416327441036,
+        "positive_uniform_minus_main_pp": 0.0,
+        "positive_uniform_time_over_main": 0.9347666162366297,
+        "forcing_time_over_main": 0.9294292332537587,
+        "forcing_time_over_positive_fullfine": 1.176090950047644
+      }
+    ]
+  },
+  "primary": {
+    "report_name": "forcing_only_v1",
+    "execution_arm": "forcing_only",
+    "source_function": "ecg_signed_defect.solve",
+    "flags": {
+      "center_enabled": false,
+      "forcing_only": true,
+      "refit_nominal": false,
+      "capture_diagnostics": "enabled only for saved diagnostics, disabled in warm timings"
+    },
+    "groups": 32,
+    "nominal_rank": 64,
+    "active_nominal_modes": 50,
+    "error_rank": 16,
+    "active_radius_modes": 14,
+    "nominal_candidate": "Original frozen rank64 candidate unchanged; reference detector, input, readout and thresholds unchanged.",
+    "defect_bank": "Existing unconstrained signed_defect_bank_v1.json top-level weights/rho/epsilon, same coefficients as mechanism forcing_only; not positive_defect_bank.",
+    "forcing": "q*epsilon_D*group_magnitude_allowance + abs(q*sum(c_j*nominal_signed_trace_j)); no Q14 center history or center-absmax. Q14 radius history and max remain.",
+    "numeric_bytes": 52880,
+    "byte_breakdown_from_development": {
+      "nominal_signed": 3200,
+      "group_magnitude": 1600,
+      "nominal_recent": 512,
+      "radius_history": 896,
+      "radius_max": 64,
+      "group_scratch": 64,
+      "readout": 9,
+      "group_index_int64": 64
+    },
+    "kernel_items_from_development": {
+      "recent_kernel": 8,
+      "nominal_weights_and_poles": 100,
+      "error_weights_and_poles": 28,
+      "decay": 3,
+      "defect_weights": 50
+    },
+    "no_new_parameter_change": true,
+    "no_ECG_refit": true,
+    "no_retraining": true,
+    "no_rank_group_threshold_selection_in_validation": true
+  },
+  "fixed_fits": {
+    "nominal_residuals": {
+      "48": 3.229834758893256e-08,
+      "64": 4.687432073770283e-09,
+      "105": 4.170765924624639e-09,
+      "229": 3.5324730029841744e-09
+    },
+    "error_epsilon": 0.0036278272201646583,
+    "forcing_defect_epsilon": 1.863548457537834e-09,
+    "positive_defect_epsilon": 2.002878698801002e-09,
+    "horizon": 65536,
+    "source_identities": {
+      "code/ecg_signed_defect.py": "35e92a174893f69b11573d1694d7e16c0f1ae6afd90c634dca1d76131c0b2ca2",
+      "code/ecg_signed_defect_experiment.py": "d6425bccb031f4a16e0cae099b33f4af380e26df14c0d2dd199d38f312cff624",
+      "code/ecg_reset_envelope.py": "ed47f1fad604e64c4364e42105ace0766bf559a8c8445afdca0a0798760255d1",
+      "protocol/signed_defect_bank_v1.json": "4cb290ea7ab872e6c9246f19ac2c47ea3edb3ac153b2829b9ca39b1928f4c4d4",
+      "protocol/signed_defect_baseline_residuals.json": "4a168d1585df634cf05d8ffa47ac3cfcc850494a8b36ec6a9584c967632ab11a",
+      "protocol/frozen_adaptive_v4.json": "0c2d7ea2feb8d9e3e964caf481254bc868cc99765a978a371f815bcb65c90351",
+      "protocol/signed_defect_plan.json": "ee650fcaf16e86ac24982ed5649ad76abc100935ea90e0673856ab463053c6e3"
+    },
+    "freeze_rule": "Use exactly these mechanism-tested fits/coefficients, epsilons, modes, groups and flags. A correctness bug repair requires versioned disclosure and regenerated affected results; no hidden validation-guided change."
+  },
+  "validation": {
+    "pairs": [
+      {
+        "dataset": "ltafdb",
+        "record": "06",
+        "seed": 322,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "06",
+        "seed": 323,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "07",
+        "seed": 322,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "07",
+        "seed": 323,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "08",
+        "seed": 322,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "08",
+        "seed": 323,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "20",
+        "seed": 322,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "20",
+        "seed": 323,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "49",
+        "seed": 322,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "49",
+        "seed": 323,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "75",
+        "seed": 322,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "ltafdb",
+        "record": "75",
+        "seed": 323,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "001",
+        "seed": 322,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "001",
+        "seed": 323,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "002",
+        "seed": 322,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "002",
+        "seed": 323,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "003",
+        "seed": 322,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "003",
+        "seed": 323,
+        "stratum": "record_id_selected"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "015",
+        "seed": 322,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "015",
+        "seed": 323,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "052",
+        "seed": 322,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "052",
+        "seed": 323,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "117",
+        "seed": 322,
+        "stratum": "historical_stress"
+      },
+      {
+        "dataset": "shdb-af",
+        "record": "117",
+        "seed": 323,
+        "stratum": "historical_stress"
+      }
+    ],
+    "pair_count": 24,
+    "selection": {
+      "stage1_disclosure": "01/112/13 seed321 are previously viewed development/mechanism cases, not holdout.",
+      "stage2_record_id_rule": "For LTAFDB, lexicographically sort existing feature IDs, exclude the six prior mechanism/budget-pilot records {00,01,03,05,112,13}, take first three =>06/07/08. For SHDB-AF take first three lexicographic existing IDs =>001/002/003. No substitution using coverage or new method outcomes.",
+      "stage2_stress_rule": "Use historical longest-unresolved record IDs listed before this method: LTAFDB20/49/75, SHDB015/052/117. These are explicitly outcome-selected historical stress records, not representative/random samples.",
+      "seeds": [
+        322,
+        323
+      ],
+      "scope": "All selected records have prior numerical evaluation; stage2 is not a wholly unseen dataset or virgin holdout. Report ID-selected and stress strata separately, and repeated seeds on the same records separately from independent sample counts.",
+      "stage2_tuning": "Do not inspect or use signed-method stage2 results for bank fitting, rank/group/threshold choice or stopping-case replacement. If implementation changes after outcomes, label a new version and treat these cases as development."
+    },
+    "case_list_unchanged": true,
+    "arms": [
+      {
+        "name": "signed_defect",
+        "role": "original proposed center method; retain as diagnostic, not primary"
+      },
+      {
+        "name": "center_off",
+        "role": "no center or forcing; fixed-candidate causal baseline"
+      },
+      {
+        "name": "forcing_only",
+        "role": "selected simplified primary, original nominal trajectory preserved"
+      },
+      {
+        "name": "signed_positive",
+        "role": "center method with separately positivity-constrained defect fit; diagnostic"
+      },
+      {
+        "name": "signed_refit",
+        "role": "same signed correction coefficients inserted into nominal approximation, no temporal center; trajectory may change"
+      },
+      {
+        "name": "old_fullfine64",
+        "role": "frozen rank64/error16 tight current backend"
+      },
+      {
+        "name": "uniform64_g64",
+        "role": "same-rank fixed-candidate strong simple baseline"
+      },
+      {
+        "name": "uniform105_g32",
+        "role": "51,088-byte feasible higher-rank simple baseline; candidate may change"
+      },
+      {
+        "name": "uniform229_g58",
+        "role": "65,344-byte feasible higher-rank simple baseline; candidate may change"
+      },
+      {
+        "name": "positive_refit_fullfine",
+        "role": "64,256-byte simple positive-constrained kernel refit; candidate trajectory may change"
+      },
+      {
+        "name": "positive_refit_uniform",
+        "role": "58,912-byte positive-constrained kernel refit with uniform G64; candidate trajectory may change"
+      }
+    ],
+    "all11_required": true,
+    "candidate_identity_required_arms": [
+      "signed_defect",
+      "center_off",
+      "forcing_only",
+      "signed_positive",
+      "old_fullfine64",
+      "uniform64_g64"
+    ],
+    "trajectory_may_change_arms": [
+      "signed_refit",
+      "uniform105_g32",
+      "uniform229_g58",
+      "positive_refit_fullfine",
+      "positive_refit_uniform"
+    ],
+    "no_stage2_results_read_for_this_selection": true,
+    "stage2_gate_application": "Replace proposed-primary name by forcing_only only; preserve original safety, mechanism, utility, comparator-envelope and reporting thresholds without weakening. All11 arms remain visible, including methods that beat the chosen primary.",
+    "output_directory": "results/signed_defect_v1_validation or another new non-existing versioned directory; no reuse of mechanism-result caches."
+  },
+  "unchanged_gates": {
+    "kind": "Predeclared engineering/research decision thresholds, not statistical significance or population acceptance probabilities.",
+    "safety": [
+      "zero wrong certified alarms",
+      "zero reference containment violations above 5e-11",
+      "required candidate identity holds",
+      "actual persistent numeric bytes<=65536",
+      "valid completed bank/theory preconditions"
+    ],
+    "stage2_mechanism": "At least one historical stress pair in EACH dataset gains>=1.0pp versus center-off and old_full_fine64, without any pair losing>0.5pp. Two seeds of one record are not two independent records.",
+    "stage2_utility": "Safety and stage2 mechanism must pass; additionally, demonstrate a nondominated feasible tradeoff against all prespecified simple baselines, including applicable refits. Coverage route: >=1.0pp descriptive aggregate gain in BOTH dataset stress strata with <=10% total paired warm-time overhead and no pair losing>0.5pp. Cost route: cover within0.1pp of the comparison envelope in EACH dataset/seed/stratum, with >=10% lower numeric storage than the least-storage baseline reaching that coverage OR >=10% lower paired warm time than the fastest baseline reaching that coverage, and no greater storage for a speed claim. Report per-pair counterexamples."
+  },
+  "unchanged_endpoints": {
+    "coverage": "certified scored frames / scored frames; score mask = feature mask and binary rhythm label, all input frames still processed.",
+    "wrong_certified": "Count on all processed frames and on scoring subset: certified candidate alarm != same-model full-reference alarm. Must be zero.",
+    "containment": "Reference logit and alarm-score interval excess, strict maxima/counts and counts above 5e-11; float64 diagnostic tolerance, not directed rounding. Also report candidate inclusion when required by the certificate construction.",
+    "longest_unknown": "Maximum uninterrupted uncertified alarm run in seconds over the full stream that intersects scoring, including intervening unscored time; report run counts.",
+    "max_score_radius": "max over complete record of max(candidate_score-lower,upper-candidate_score); if a reference-centered interval excludes the candidate, report center offset separately and use max absolute endpoint-to-candidate distance as the score-error certificate. Do not clip negative one-sided values or confuse alarm certainty with small score error.",
+    "runtime": "Three warm paired complete-inference calls per arm/case, shuffled fixed-seed order; JIT warmup outside timing, diagnostics/IO/preprocessing excluded; state+bounds+readout+alarm included. Median per case and ratio against each baseline. Record concurrent load; no speed/adoption claim if uncontrolled unrelated computation remains.",
+    "numeric_bytes": "Enumerated actually persistent allocated states+banks+indices+96B reserve; pruning zero modes must be implemented consistently. No total-RAM claim.",
+    "spike_differences": "candidate-vs-original rank64 and candidate-vs-full_reference; compare logit/score/alarm identities too. For signed/center-off/rank64 controls any original-candidate change invalidates fixed-candidate interpretation.",
+    "secondary": [
+      "uncertain_internal_event_count",
+      "gained/lost_certified_frames_vs_each_baseline",
+      "max/median pre/post radius",
+      "center_on_vs_off deltas",
+      "nominal/defect/error residual and actual mode counts",
+      "failed fit or applicability reason"
+    ]
+  },
+  "unchanged_budget": {
+    "cap_bytes": 65536,
+    "alarm_reserve_bytes": 96,
+    "scope": "All persistent numeric solver/certificate state and runtime kernel parameters, including center/error maxima, index arrays and any additional Rmax; excludes shared frozen model/preprocessing/input/materialized diagnostics/process overhead.",
+    "over_budget": "Report but cannot count as a winning/adoptable method; no hidden removal of allocated arrays."
+  },
+  "unchanged_reporting": {
+    "pair_table_columns": [
+      "dataset",
+      "record",
+      "seed",
+      "stratum",
+      "arm",
+      "frames",
+      "scored_frames",
+      "certified_scored",
+      "coverage",
+      "wrong_certified",
+      "max_logit_excess",
+      "max_score_excess",
+      "violations_beyond_slack",
+      "longest_unknown_seconds",
+      "max_score_radius",
+      "warm_seconds_3",
+      "warm_median",
+      "numeric_bytes",
+      "candidate_original_spike_differences",
+      "candidate_reference_spike_differences",
+      "center_off_gain_pp",
+      "gained_certifications",
+      "lost_certifications"
+    ],
+    "aggregation": "Within each dataset/seed/stratum give scored-frame-weighted coverage plus unweighted record deltas and all per-pair rows. Do not pool ID-selected/stress or repeated seeds into a population success rate. Do not substitute high aggregate coverage for worst unknown duration.",
+    "confidence_intervals": "Optional paired whole-record descriptive intervals; do not treat frames or repeated model seeds as independent records. This small fixed suite is not designed for a significance claim.",
+    "outputs": "Execution may create a distinct results/signed_defect_v1 run directory and actual fit/allocation/run manifests. This planning action writes only these MD/JSON protocol files."
+  },
+  "timing": {
+    "warm_repeats": 3,
+    "scope": "Three warm paired complete-inference calls per arm/case, shuffled fixed-seed order; JIT warmup outside timing, diagnostics/IO/preprocessing excluded; state+bounds+readout+alarm included. Median per case and ratio against each baseline. Record concurrent load; no speed/adoption claim if uncontrolled unrelated computation remains.",
+    "observed_stage1_order": "Actual runner uses np.random.default_rng(seed+sum(ord(character) for character in record_id)), instead of protocol timing seed20261203; disclose this implementation deviation. Orders are shuffled and all11 arms receive3 repeats.",
+    "extension_order": "Keep this existing deterministic record/seed order; no timing-order tuning after results.",
+    "comparability": "Report three raw warm calls and median for every pair. If unrelated concurrent compute remains, label time descriptive and do not pass a speed-based gate."
+  },
+  "interpretation_limits": [
+    "forcing_only was selected after viewing the known3 development cases and additional development diagnostic arms. It is not the original preregistered primary, and3 viewed cases are not holdout.",
+    "Raw b+c is not a valid positive bank here; added positive-constrained refits use a different fit and are a legitimate simpler alternative, not the exact same signed correction.",
+    "Large112/13 gains do not establish necessity of temporal centers, global superiority, clinical quality or whole-dataset coverage.",
+    "The selected primary sacrifices30 certifications on record01 relative to center main and403 relative to100% positive fullfine; retain this known counterexample.",
+    "More accurate positive refit fullfine is faster and achieves100% on all3 but usesmore bytes; forcing_only is a memory tradeoff, not across-the-board dominance.",
+    "All24 validation pairs were chosen before signed-method outcomes but have old numerical evaluation history. ID-rule and historical-stress strata stay separate; seeds repeat recordings.",
+    "Use of existing signed traces for structured forcing may explain gains without cross-time correction state. Credit the supported residual/forcing mechanism rather than claiming a necessary center architecture.",
+    "Float64 cushions plus reference checks are empirical support for real-arithmetic bounds, not directed-rounding formal certification.",
+    "Any failed unchanged utility gate is reported as failure; no favorable-case substitution, pooling strata to hide losses, or post-result threshold relaxation."
+  ],
+  "audit_status": "Development numerical-summary and stored state/kernel-item consistency checked; raw NPZ arrays not yet present locally at protocol creation, so independent array audit pending.",
+  "no_new_experiments_run_by_protocol_author": true
+}

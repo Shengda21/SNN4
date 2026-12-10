@@ -1,0 +1,86 @@
+{
+  "schema": "reset_balance_budget_builder_policy_v1",
+  "alpha": 0.6,
+  "h": 2.0,
+  "leak": 0.05,
+  "horizon": 65536,
+  "recent": 8,
+  "D": 64,
+  "budgets": [
+    24576,
+    32768,
+    49152,
+    65536
+  ],
+  "error_modes": [
+    11,
+    14,
+    16
+  ],
+  "error_source_labels": {
+    "11": "12",
+    "14": "16",
+    "16": "18"
+  },
+  "error_epsilon_addition": 1e-10,
+  "bytes": {
+    "fullfine_fixed": 4864,
+    "fullfine_per_K": 1040,
+    "fullfine_per_L": 528,
+    "balance_extra": 304,
+    "uniform_g32_fixed": 6400,
+    "uniform_g32_per_K": 784,
+    "uniform_g64_fixed": 6912,
+    "uniform_g64_per_K": 1040
+  },
+  "pole_rules": [
+    {
+      "id": "canonical",
+      "minimum_rate_factor": 0.1,
+      "maximum_rate": "max(1,10/(recent+1))"
+    },
+    {
+      "id": "slower_maxrate1",
+      "minimum_rate_factor": 0.1,
+      "maximum_rate": "1"
+    }
+  ],
+  "fitting": {
+    "training_log_samples": 1024,
+    "training_dense_initial_lags": 128,
+    "nnls_maxiter_factor": 100,
+    "minimax_max_exchanges": 12,
+    "minimax_extrema_per_exchange": 100,
+    "minimax_svd_rcond": 1e-14,
+    "minimax_scaled_stop": 2e-06,
+    "minimax_absolute_stop": 1e-14,
+    "lp_time_limit_seconds": 15,
+    "lp_primal_tolerance": 1e-09,
+    "lp_dual_tolerance": 1e-09,
+    "coefficient_policy": "Relative NNLS followed by nonnegative minimax correction in numerically resolved SVD coordinates. Project only newly optimized negative roundoff coefficients to zero and rescan; prune exactly zero coefficients. Never truncate existing banks."
+  },
+  "validation": {
+    "kernel": "audit_parameter_bank.stable_kernel positive even-binomial series",
+    "grid": "all integer lags recent+1..65536",
+    "decimal_precision": 80,
+    "decimal_top_extrema": 16,
+    "decimal_neighbors": true,
+    "decimal_geometric_probes": 12,
+    "padding": "max(1e-12,64*float64_eps*(1+max(sum(abs(b)*rho^power)/kernel)))",
+    "runtime_epsilon": "nextafter(max(full_scan,Decimal_probes)+padding,+infinity); existing source epsilon also retained if larger",
+    "scope": "Numerical finite-grid/Decimal evidence and explicit padding, not a formal interval certificate"
+  },
+  "selection": {
+    "nominal_by_cap": "minimum (padded epsilon, actual active modes, bank id) over all available candidates with active modes<=cap",
+    "fullfine_surrogate": "epsK/(1-epsK)/(1-q/(1-epsE))",
+    "fullfine_validity": "epsK<1 and epsE<1-q",
+    "fullfine_tie": [
+      "numeric_bytes",
+      "L",
+      "nominal_bank_id"
+    ],
+    "uniform": "minimum padded epsilon at maximum feasible cap; actual-K fallback allowed",
+    "source_pool": "All feasible frozen nominal banks and legacy positive_refitted_fit; all new NNLS/minimax candidates. No truncation of old banks.",
+    "data_policy": "Kernel only. No ECG input/reference/coverage/timing is read for bank or allocation selection."
+  }
+}

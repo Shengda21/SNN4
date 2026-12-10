@@ -1,0 +1,138 @@
+{
+  "dataset": "but-cgm",
+  "version": "1.0.0",
+  "release_date": "2026-11-02",
+  "doi": "10.13026/hv8f-3w60",
+  "license": "CC-BY-4.0",
+  "selection": "first12 eligible session IDs lexicographically with released ECG interior calendar day; earliest released daily ECG file fully inside published measurement start/stop; preserve NaN gaps; no selection by inference outcomes",
+  "excluded_metadata_only": [
+    {
+      "record": "110001",
+      "reason": "no released ECG file for interior calendar day"
+    }
+  ],
+  "label_policy": "unlabelled numerical evaluation only; no AF accuracy",
+  "files": [
+    {
+      "record": "101001",
+      "key": "but-cgm/1.0.0/101001/101001_2139-03-03_ECG.h5",
+      "relative_path": "101001/101001_2139-03-03_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/101001/101001_2139-03-03_ECG.h5",
+      "bytes": 93688590,
+      "date": "2139-03-03",
+      "measurement_start": "2139-03-02 12:22:00",
+      "measurement_stop": "2139-03-12 23:52:00"
+    },
+    {
+      "record": "102001",
+      "key": "but-cgm/1.0.0/102001/102001_2120-02-22_ECG.h5",
+      "relative_path": "102001/102001_2120-02-22_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/102001/102001_2120-02-22_ECG.h5",
+      "bytes": 100987602,
+      "date": "2120-02-22",
+      "measurement_start": "2120-02-21 08:46:00",
+      "measurement_stop": "2120-03-02 20:16:00"
+    },
+    {
+      "record": "103001",
+      "key": "but-cgm/1.0.0/103001/103001_2184-04-01_ECG.h5",
+      "relative_path": "103001/103001_2184-04-01_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/103001/103001_2184-04-01_ECG.h5",
+      "bytes": 93292845,
+      "date": "2184-04-01",
+      "measurement_start": "2184-03-31 14:29:00",
+      "measurement_stop": "2184-04-10 19:19:00"
+    },
+    {
+      "record": "104001",
+      "key": "but-cgm/1.0.0/104001/104001_2191-03-03_ECG.h5",
+      "relative_path": "104001/104001_2191-03-03_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/104001/104001_2191-03-03_ECG.h5",
+      "bytes": 92893649,
+      "date": "2191-03-03",
+      "measurement_start": "2191-03-02 16:41:00",
+      "measurement_stop": "2191-03-11 15:11:00"
+    },
+    {
+      "record": "105001",
+      "key": "but-cgm/1.0.0/105001/105001_2121-02-06_ECG.h5",
+      "relative_path": "105001/105001_2121-02-06_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/105001/105001_2121-02-06_ECG.h5",
+      "bytes": 93941612,
+      "date": "2121-02-06",
+      "measurement_start": "2121-02-05 17:09:00",
+      "measurement_stop": "2121-02-16 04:39:00"
+    },
+    {
+      "record": "106001",
+      "key": "but-cgm/1.0.0/106001/106001_2110-03-19_ECG.h5",
+      "relative_path": "106001/106001_2110-03-19_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/106001/106001_2110-03-19_ECG.h5",
+      "bytes": 96145854,
+      "date": "2110-03-19",
+      "measurement_start": "2110-03-18 08:29:00",
+      "measurement_stop": "2110-03-26 19:38:00"
+    },
+    {
+      "record": "107001",
+      "key": "but-cgm/1.0.0/107001/107001_2141-03-22_ECG.h5",
+      "relative_path": "107001/107001_2141-03-22_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/107001/107001_2141-03-22_ECG.h5",
+      "bytes": 93222459,
+      "date": "2141-03-22",
+      "measurement_start": "2141-03-21 11:11:00",
+      "measurement_stop": "2141-03-31 08:41:00"
+    },
+    {
+      "record": "108001",
+      "key": "but-cgm/1.0.0/108001/108001_2138-04-10_ECG.h5",
+      "relative_path": "108001/108001_2138-04-10_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/108001/108001_2138-04-10_ECG.h5",
+      "bytes": 92202865,
+      "date": "2138-04-10",
+      "measurement_start": "2138-04-09 13:56:00",
+      "measurement_stop": "2138-04-20 01:26:00"
+    },
+    {
+      "record": "109001",
+      "key": "but-cgm/1.0.0/109001/109001_2106-03-11_ECG.h5",
+      "relative_path": "109001/109001_2106-03-11_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/109001/109001_2106-03-11_ECG.h5",
+      "bytes": 93541706,
+      "date": "2106-03-11",
+      "measurement_start": "2106-03-10 15:18:00",
+      "measurement_stop": "2106-03-20 23:59:00"
+    },
+    {
+      "record": "111001",
+      "key": "but-cgm/1.0.0/111001/111001_2163-02-16_ECG.h5",
+      "relative_path": "111001/111001_2163-02-16_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/111001/111001_2163-02-16_ECG.h5",
+      "bytes": 94850556,
+      "date": "2163-02-16",
+      "measurement_start": "2163-02-15 08:42:00",
+      "measurement_stop": "2163-02-25 08:27:00"
+    },
+    {
+      "record": "112001",
+      "key": "but-cgm/1.0.0/112001/112001_2184-04-14_ECG.h5",
+      "relative_path": "112001/112001_2184-04-14_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/112001/112001_2184-04-14_ECG.h5",
+      "bytes": 92392359,
+      "date": "2184-04-14",
+      "measurement_start": "2184-04-13 09:01:00",
+      "measurement_stop": "2184-04-23 20:31:00"
+    },
+    {
+      "record": "113001",
+      "key": "but-cgm/1.0.0/113001/113001_2105-03-11_ECG.h5",
+      "relative_path": "113001/113001_2105-03-11_ECG.h5",
+      "url": "https://physionet-open.s3.amazonaws.com/but-cgm/1.0.0/113001/113001_2105-03-11_ECG.h5",
+      "bytes": 97976865,
+      "date": "2105-03-11",
+      "measurement_start": "2105-03-10 11:44:00",
+      "measurement_stop": "2105-03-20 22:28:00"
+    }
+  ],
+  "total_bytes": 1135136962
+}

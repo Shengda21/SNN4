@@ -1,0 +1,241 @@
+{
+  "schema": "sparse_fine_plan_v1",
+  "created_utc": "2026-12-05T09:47:19.956620+00:00",
+  "purpose": "Test whether AFDB-only output-obstruction allocation improves final alarm certification at the same memory cap.",
+  "stage": "exploratory; existing 27 viewed pairs; allocation frozen before new external inference",
+  "seeds": [
+    321,
+    322,
+    323
+  ],
+  "calibration_records": [
+    "04015",
+    "04043",
+    "04048",
+    "04126",
+    "04746",
+    "04908",
+    "04936",
+    "05091",
+    "05121",
+    "05261",
+    "06426",
+    "06453",
+    "06995",
+    "07162",
+    "07859",
+    "07879",
+    "07910",
+    "08215",
+    "08219",
+    "08378",
+    "08405",
+    "08434",
+    "08455"
+  ],
+  "configs": [
+    {
+      "id": "b32_q11_s3",
+      "budget": 32768,
+      "Q": 11,
+      "S": 3,
+      "extra_groups": 33,
+      "nominal_bank_id": "fit_k35_canonical_minimax"
+    },
+    {
+      "id": "b48_q11_s35",
+      "budget": 49152,
+      "Q": 11,
+      "S": 35,
+      "extra_groups": 40,
+      "nominal_bank_id": "legacy_positive_refit"
+    }
+  ],
+  "policies": [
+    "decision_deficit",
+    "unknown_count",
+    "reducible_count",
+    "head",
+    "spread",
+    "random_17",
+    "random_29",
+    "random_43"
+  ],
+  "random_seeds": [
+    17,
+    29,
+    43
+  ],
+  "evaluation_cases": [
+    {
+      "dataset": "ltafdb",
+      "record": "01",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "112",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "13",
+      "seed": 321,
+      "stratum": "viewed_mechanism_development"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "06",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "07",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "08",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "20",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "49",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "ltafdb",
+      "record": "75",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "001",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "002",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 322,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "003",
+      "seed": 323,
+      "stratum": "record_id_selected"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "015",
+      "seed": 323,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "052",
+      "seed": 322,
+      "stratum": "historical_stress"
+    },
+    {
+      "dataset": "shdb-af",
+      "record": "117",
+      "seed": 323,
+      "stratum": "historical_stress"
+    }
+  ],
+  "timing_seed": 20261206,
+  "timing_repeats": 3,
+  "primary": "decision_deficit; equal-record mean one-neuron reduction of alarm-side deficit on AFDB; ties use abs-head then ID",
+  "secondary": "unknown_count, fine-reducible count, abs-head, deterministic spread, 3 fixed random orders",
+  "candidate": "unchanged positive bank and reset path across all policies per budget",
+  "ledger": "state + bank weights/decays + sorted int64 selected IDs + 96-byte readout queue; shared model/input/diagnostic arrays excluded for all arms",
+  "success": "final-output coverage beats same-cap strong uniform and full-fine refit; valid interval/candidate identity checks; no universal-advantage claim",
+  "scope": "Real-arithmetic certificate evaluated in float64 with cushion; direct-reference checks tolerance 5e-11. No clinical diagnostic improvement claim."
+}
