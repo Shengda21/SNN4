@@ -74,7 +74,7 @@ python code/ecg_pipeline.py
 python code/ecg_shdb_reference.py --ecg-root .
 ```
 
-`ecg_pipeline.py` extracts the AFDB and LTAFDB features, runs record-disjoint cross-validation on AFDB, trains the three readout models on all of AFDB and computes the full-history references on LTAFDB. The readout model of seed 323 is included as `results/task/models/fexternal_frac_a06_s323.npz`. `ecg_shdb_reference.py` adds the SHDB-AF references. BUT CGM references are computed by `run_recent_extension.py`, and AFDB references for the ladder by `run_agreement_ladder.py`.
+`ecg_pipeline.py` extracts the AFDB and LTAFDB features, runs record-disjoint cross-validation on AFDB, trains the three readout models on all of AFDB and computes the full-history references on LTAFDB. The three readout models are included as `results/task/models/fexternal_frac_a06_s{321,322,323}.npz`, so the runners need no retraining. `ecg_shdb_reference.py` adds the SHDB-AF references. BUT CGM references are computed by `run_recent_extension.py`, and AFDB references for the ladder by `run_agreement_ladder.py`.
 
 ### 3. Kernel banks
 
