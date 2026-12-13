@@ -162,7 +162,7 @@ def main():
     bx.set_ylim(-3, 112)
     bx.set_yticks([0, 25, 50, 75, 100])
     bx.set_xlabel(r"Relative kernel error $\varepsilon_K$")
-    bx.set_ylabel("Scored alarms, evaluation pairs (%)")
+    bx.set_ylabel("Scored frames, evaluation pairs (%)")
     title(bx, "b", "Agreement and its proof")
 
     # (c) hour of the first changed alarm where development testing showed none

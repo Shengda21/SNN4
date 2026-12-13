@@ -1,4 +1,4 @@
-"""Figure fig2_diagnostics.pdf: one unresolved spike, prefix versus continuing test, failing allowances, reset image.
+"""Figure fig2_diagnostics.pdf: one unresolved spike, prefix versus continuing test, first failing comparison, reset image.
 
 Inputs: results/revision_mechanism, results/sparse_guard_diagnosis_v1, results/reset_envelope.
 """
@@ -70,7 +70,7 @@ def panel_ab(ax, flags):
     ax.step(x, upper, where="post", color=BLUE, linewidth=0.9)
     ax.step(x, lower, where="post", color=BLUE, linewidth=0.9)
     ax.step(x, reference, where="post", color=DARK, linestyle="--", linewidth=1.0, label="Full-history score")
-    ax.axhline(threshold, color=ORANGE, linestyle=":", linewidth=1.0, label=f"Threshold {threshold:g}")
+    ax.axhline(threshold, color=ORANGE, linestyle=":", linewidth=1.0, label=f"Alarm threshold {threshold:g}")
     ax.set_yscale("log")
     ax.set_ylim(float(lower.min()) * 0.55, 1.9)
     ax.yaxis.set_major_locator(FixedLocator([1e-15, 1e-12, 1e-8, 1e-4, 1]))
@@ -91,7 +91,7 @@ def panel_ab(ax, flags):
     )
     rows = [
         ("Prefix certified", d["prefix_certified"] == 1, GRAY),
-        ("Alarm certified", d["final_certified"] == 1, BLUE),
+        ("Continuing certified", d["final_certified"] == 1, BLUE),
         ("Unresolved spike", d["new_uncertain_spikes"] > 0, DARK),
     ]
     for y, (label, active, color) in zip([2, 1, 0], rows):
@@ -267,7 +267,7 @@ def panel_d(ax):
     ax.tick_params(axis="y", length=0, pad=3)
     ax.set_ylim(y - 0.9, -0.6)
     ax.set_xlim(0, 9.2)
-    ax.set_xlabel(r"Allowance ($\times10^{-9}$)")
+    ax.set_xlabel(r"Error radius ($\times10^{-9}$)")
     ax.spines["left"].set_visible(False)
     title(ax, "d", "First failing comparison")
     return dict(source=str(source.relative_to(ROOT)).replace("\\", "/"), rows=evidence)
@@ -341,18 +341,38 @@ def panel_e(ax):
 
 
 def main():
-    fig = plt.figure(figsize=(6.6, 6.4))
-    gs = fig.add_gridspec(
-        1, 2, width_ratios=[1.1, 1.0], left=0.15, right=0.985, top=0.96, bottom=0.075, wspace=0.4
+    fig = plt.figure(figsize=(6.6, 4.7))
+    outer = fig.add_gridspec(
+        2,
+        2,
+        width_ratios=[1.3, 1.0],
+        height_ratios=[2.35, 1.6],
+        left=0.16,
+        right=0.985,
+        top=0.925,
+        bottom=0.085,
+        wspace=0.32,
+        hspace=0.44,
     )
-    gs_left = gs[0, 0].subgridspec(2, 1, height_ratios=[2.6, 1.3], hspace=0.18)
-    ax_a = fig.add_subplot(gs_left[0])
-    ax_b = fig.add_subplot(gs_left[1], sharex=ax_a)
-    gs_right = gs[0, 1].subgridspec(3, 1, height_ratios=[1.3, 1.15, 0.95], hspace=0.62)
-    ax_c = fig.add_subplot(gs_right[0])
-    ax_d = fig.add_subplot(gs_right[1])
-    ax_e = fig.add_subplot(gs_right[2])
+    left = outer[0, 0].subgridspec(2, 1, height_ratios=[1.75, 1.0], hspace=0.3)
+    ax_a = fig.add_subplot(left[0])
+    ax_b = fig.add_subplot(left[1], sharex=ax_a)
+    ax_c = fig.add_subplot(outer[0, 1])
+    ax_d = fig.add_subplot(outer[1, 0])
+    ax_e = fig.add_subplot(outer[1, 1])
     evidence = dict(ab=panel_ab(ax_a, ax_b), c=panel_c(ax_c), d=panel_d(ax_d), e=panel_e(ax_e))
+    # One legend row above (a) keeps the curves uncovered; (a) and (c) share the title height.
+    ax_a.legend(
+        loc="lower left",
+        bbox_to_anchor=(0, 1.0),
+        ncol=3,
+        frameon=False,
+        handlelength=1.4,
+        columnspacing=1.0,
+        borderaxespad=0.1,
+    )
+    for ax in (ax_a, ax_c):
+        ax.set_title(ax.get_title(loc="left"), loc="left", pad=15)
     OUT.mkdir(parents=True, exist_ok=True)
     for suffix in ("pdf", "png"):
         fig.savefig(OUT / f"fig2_diagnostics.{suffix}", dpi=300, facecolor="white")

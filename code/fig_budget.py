@@ -164,8 +164,8 @@ def main():
     for s in ("top", "right", "left", "bottom"):
         hx.spines[s].set_visible(False)
     hx.axhline(4.5, color="white", linewidth=2.2)
-    for i, j in np.argwhere((cov < 100) & (cov >= 99)):
-        hx.plot(j, i, marker=".", color="white", markersize=2.5)
+    for i, j in np.argwhere(cov < 100):
+        hx.plot(j, i, marker=".", color="white" if cov[i, j] >= 50 else DARK, markersize=2.5)
     cb = fig.colorbar(im, ax=hx, fraction=0.022, pad=0.012)
     cb.set_label("Certified (%)", fontsize=6.8)
     cb.ax.tick_params(labelsize=6.3)
@@ -173,7 +173,7 @@ def main():
     fig.text(
         0.27,
         0.012,
-        "* Beyond-cap binary64 precision controls.  Dots mark pairs above 99% but incomplete.",
+        "* Beyond-cap binary64 precision controls.  Dots mark incomplete pairs.",
         fontsize=6.3,
         color=GRAY,
     )

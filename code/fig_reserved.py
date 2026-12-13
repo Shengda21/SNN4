@@ -145,7 +145,7 @@ def main():
         bx.plot([hi, hi], [y - 0.12, y + 0.12], color=GRAY, linewidth=1.0)
         bx.scatter(est, y, s=28, color=BLUE, zorder=3)
         bx.text(
-            0.0, y - 0.3, f"{est:.4f}  [{lo:.4f}, {hi:.4f}]", fontsize=6.1, color=DARK, ha="left", va="center"
+            0.0, y - 0.3, f"{est:.6f}  [{lo:.6f}, {hi:.6f}]", fontsize=6.1, color=DARK, ha="left", va="center"
         )
     bx.axvline(0, color="#BBBBBB", linewidth=0.7, zorder=0)
     bx.set_yticks(ys, [it[0] for it in items])
@@ -162,7 +162,7 @@ def main():
     ys = np.arange(len(inc))
     for y, k in zip(ys, inc):
         u, f = 100 * by[k][UNI]["coverage"], 100 * by[k][FINE]["coverage"]
-        if f > u:
+        if f - u >= 1:
             cx.annotate(
                 "",
                 xy=(f, y),
